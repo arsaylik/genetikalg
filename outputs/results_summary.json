@@ -1,0 +1,54 @@
+{
+  "dataset_path": "/Users/arsaylik/Desktop/toprak-kalitesi-ga-projesi/data/Soil-Climate-data.csv",
+  "sample_count": 10000,
+  "positive_class_ratio": 0.0708,
+  "ga_config": {
+    "population_size": 24,
+    "generations": 20,
+    "crossover_rate": 0.85,
+    "mutation_rate": 0.1,
+    "elite_size": 2,
+    "tournament_size": 3,
+    "cv_folds": 4,
+    "test_size": 0.2,
+    "seed": 42
+  },
+  "best_generation": 6,
+  "best_fitness": 0.46383223482979485,
+  "best_chromosome": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "selected_features": [
+    "Irrigation_Available",
+    "Soil_Nitrogen"
+  ],
+  "selected_feature_count": 2,
+  "cross_validation_scores": {
+    "mean_f1": 0.280941451805495,
+    "mean_balanced_accuracy": 0.8048811646248923,
+    "sparsity_bonus": 0.8
+  },
+  "baseline_test_metrics": {
+    "accuracy": 0.6855,
+    "balanced_accuracy": 0.7949597477220698,
+    "precision": 0.17489986648865152,
+    "recall": 0.9225352112676056,
+    "f1": 0.2940516273849607
+  },
+  "ga_test_metrics": {
+    "accuracy": 0.658,
+    "balanced_accuracy": 0.8159311087190527,
+    "precision": 0.17191283292978207,
+    "recall": 1.0,
+    "f1": 0.29338842975206614
+  }
+}

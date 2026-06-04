@@ -1,0 +1,25 @@
+generation,individual_id,fitness,mean_f1,mean_balanced_accuracy,selected_count,selected_features,Crop_Type,Soil_Type,Farm_Size_Acres,Irrigation_Available,Soil_pH,Soil_Nitrogen,Soil_Organic_Matter,Temperature,Rainfall,Humidity
+0,0,0.39383783472338385,0.2963918351697654,0.8047325674521454,10,"Crop_Type, Soil_Type, Farm_Size_Acres, Irrigation_Available, Soil_pH, Soil_Nitrogen, Soil_Organic_Matter, Temperature, Rainfall, Humidity",1,1,1,1,1,1,1,1,1,1
+0,1,0.3070014569249592,0.15075140058137712,0.5560521861882564,3,"Crop_Type, Soil_Type, Rainfall",1,1,0,0,0,0,0,0,1,0
+0,2,0.4195190199386226,0.2792285652053323,0.7920818102206263,6,"Crop_Type, Farm_Size_Acres, Irrigation_Available, Soil_pH, Soil_Nitrogen, Humidity",1,0,1,1,1,1,0,0,0,1
+0,3,0.3942659249816053,0.24906532259795688,0.7694938611717334,6,"Crop_Type, Soil_Type, Farm_Size_Acres, Irrigation_Available, Soil_pH, Soil_Organic_Matter",1,1,1,1,1,0,1,0,0,0
+0,4,0.3938418597028225,0.24840847153504036,0.7695054128201847,6,"Crop_Type, Farm_Size_Acres, Irrigation_Available, Soil_pH, Soil_Organic_Matter, Temperature",1,0,1,1,1,0,1,1,0,0
+0,5,0.2932323081153725,0.165312042635526,0.5831179216091225,6,"Soil_Type, Soil_pH, Soil_Nitrogen, Temperature, Rainfall, Humidity",0,1,0,0,1,1,0,1,1,1
+0,6,0.4320634415372592,0.2829596149260849,0.792558767341216,5,"Crop_Type, Soil_Type, Irrigation_Available, Soil_Nitrogen, Temperature",1,1,0,1,0,1,0,1,0,0
+0,7,0.4390196304216944,0.2786721646160867,0.7915308936849521,4,"Crop_Type, Irrigation_Available, Soil_pH, Soil_Nitrogen",1,0,0,1,1,1,0,0,0,0
+0,8,0.43298024780291045,0.29253808385259783,0.8113219731948875,6,"Irrigation_Available, Soil_pH, Soil_Nitrogen, Soil_Organic_Matter, Rainfall, Humidity",0,0,0,1,1,1,1,0,1,1
+0,9,0.30644039957476177,0.15923628811626123,0.5717472491967679,4,"Crop_Type, Soil_Nitrogen, Temperature, Humidity",1,0,0,0,0,1,0,1,0,1
+0,10,0.4330382693077513,0.28005630783737717,0.8040066768538244,5,"Farm_Size_Acres, Irrigation_Available, Soil_pH, Soil_Nitrogen, Humidity",0,0,1,1,1,1,0,0,0,1
+0,11,0.28396765192556755,0.16627808303559244,0.5835475918097297,7,"Crop_Type, Soil_Type, Soil_pH, Soil_Nitrogen, Soil_Organic_Matter, Temperature, Rainfall",1,1,0,0,1,1,1,1,1,0
+0,12,0.28835069991884527,0.11783306479659268,0.48703683120423996,1,Humidity,0,0,0,0,0,0,0,0,0,1
+0,13,0.28260822988307427,0.16470909215128426,0.5821892799389579,7,"Crop_Type, Farm_Size_Acres, Soil_pH, Soil_Nitrogen, Soil_Organic_Matter, Temperature, Humidity",1,0,1,0,1,1,1,1,0,1
+0,14,0.29906068310577816,0.17088708484436196,0.5919363118277714,6,"Crop_Type, Soil_Nitrogen, Soil_Organic_Matter, Temperature, Rainfall, Humidity",1,0,0,0,0,1,1,1,1,1
+0,15,0.40038009979354006,0.2663851043224562,0.7889191279357739,7,"Crop_Type, Soil_Type, Irrigation_Available, Soil_pH, Temperature, Rainfall, Humidity",1,1,0,1,1,0,0,1,1,1
+0,16,0.2950534533420867,0.14008978555486956,0.5359803709256861,3,"Crop_Type, Soil_pH, Temperature",1,0,0,0,1,0,0,1,0,0
+0,17,0.26965421818561935,0.12714239692749046,0.5080466407310023,4,"Soil_Type, Farm_Size_Acres, Soil_pH, Soil_Organic_Matter",0,1,1,0,1,0,1,0,0,0
+0,18,0.44259750943565884,0.29280533773774864,0.8090961596244888,5,"Soil_Type, Irrigation_Available, Soil_Nitrogen, Rainfall, Humidity",0,1,0,1,0,1,0,0,1,1
+0,19,0.2945754342623135,0.16677600286599967,0.5846841295976548,6,"Crop_Type, Soil_Type, Farm_Size_Acres, Soil_pH, Soil_Nitrogen, Humidity",1,1,1,0,1,1,0,0,0,1
+0,20,0.4168242981339316,0.2845448888770277,0.8074804814554541,7,"Soil_Type, Farm_Size_Acres, Irrigation_Available, Soil_pH, Soil_Nitrogen, Soil_Organic_Matter, Humidity",0,1,1,1,1,1,1,0,0,1
+0,21,0.2914829240735292,0.12057968466884408,0.49242451615512206,1,Temperature,0,0,0,0,0,0,0,1,0,0
+0,22,0.283348709665682,0.15637309809683453,0.5668247836109581,6,"Soil_Type, Soil_pH, Soil_Nitrogen, Soil_Organic_Matter, Temperature, Humidity",0,1,0,0,1,1,1,1,0,1
+0,23,0.4426676308375337,0.2923205067048772,0.810637205917454,5,"Irrigation_Available, Soil_Nitrogen, Soil_Organic_Matter, Rainfall, Humidity",0,0,0,1,0,1,1,0,1,1
